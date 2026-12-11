@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "summary": {
     "pagesChecked": 80,
-    "pagesChanged": 2,
-    "pagesBroken": 4,
-    "newLeads": 14
+    "pagesChanged": 6,
+    "pagesBroken": 3,
+    "newLeads": 26
   },
   "feeds": [
     {
@@ -40,37 +40,37 @@
     {
       "name": "News: Diwali celebration sponsor Ontario",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "name": "News: Hamilton community grant applications open",
       "ok": true,
-      "items": 9
+      "items": 7
     },
     {
       "name": "News: multicultural events funding Canada applications open",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "name": "News: Ontario arts council grant deadline",
       "ok": true,
-      "items": 2
+      "items": 17
     },
     {
       "name": "News: Punjabi community festival sponsor Brampton",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "name": "News: South Asian cultural event sponsorship Canada",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "name": "News: student club grant Ontario university",
       "ok": true,
-      "items": 22
+      "items": 14
     },
     {
       "name": "News: Vaisakhi sponsor Ontario",
@@ -87,34 +87,7 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "mcmaster-undergraduate-student-initiatives-fund-usif": {
-      "url": "https://studentaffairs.mcmaster.ca/undergraduate-student-initiatives-fund-form/",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "41d7f265904f6512",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-11-02",
-      "lastChecked": "2026-12-08"
-    },
-    "td-corporate-donations-community-sponsorship": {
-      "url": "https://www.td.com/document/PDF/corporateresponsibility/Applying-for-Funding-in-Canada.pdf",
-      "status": "broken",
-      "httpStatus": 404,
-      "error": "",
-      "lastChecked": "2026-12-08"
-    },
-    "msu-clubs-funding-bridge-financing": {
-      "url": "https://msumcmaster.ca/governance/bylaws-policies/services-op-clubs-financial-procedures-revised-25n-2/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "1fedb853f7eb6f0b",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "rbc-sponsorships-rbc-sponsor-com": {
       "url": "https://rbc.sponsor.com/",
@@ -124,7 +97,58 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "mcmaster-undergraduate-student-initiatives-fund-usif": {
+      "url": "https://studentaffairs.mcmaster.ca/undergraduate-student-initiatives-fund-form/",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "41d7f265904f6512",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-11-02",
+      "lastChecked": "2026-12-11"
+    },
+    "msu-clubs-funding-bridge-financing": {
+      "url": "https://msumcmaster.ca/governance/bylaws-policies/services-op-clubs-financial-procedures-revised-25n-2/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "1fedb853f7eb6f0b",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "city-of-hamilton-city-enrichment-fund-arts-festivals": {
+      "url": "https://www.hamilton.ca/sites/default/files/2024-09/cityenrichmentfund-Arts-Festivals-2025-Handbook.pdf",
+      "status": "broken",
+      "httpStatus": 404,
+      "error": "",
+      "lastChecked": "2026-12-11"
+    },
+    "microsoft-employee-champions-south-asian-erg": {
+      "url": "https://www.microsoft.com/en-ca/",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "b2e555d38c6e2458",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-12-11",
+      "lastChecked": "2026-12-11"
+    },
+    "td-corporate-donations-community-sponsorship": {
+      "url": "https://www.td.com/document/PDF/corporateresponsibility/Applying-for-Funding-in-Canada.pdf",
+      "status": "broken",
+      "httpStatus": 404,
+      "error": "",
+      "lastChecked": "2026-12-11"
+    },
+    "firstontario-credit-union": {
+      "url": "https://www.firstontario.com/about-us/community-impact/events",
+      "status": "blocked",
+      "httpStatus": 403,
+      "error": "",
+      "lastChecked": "2026-12-11"
     },
     "food-basics-metro": {
       "url": "https://www.foodbasics.ca/",
@@ -134,49 +158,126 @@
       "deadlineHints": [],
       "firstSeen": "2026-11-12",
       "lastChanged": null,
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-11",
       "error": ""
-    },
-    "microsoft-employee-champions-south-asian-erg": {
-      "url": "https://www.microsoft.com/en-ca/",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "0cc7f507154b2da7",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-12-04",
-      "lastChecked": "2026-12-08"
-    },
-    "city-of-hamilton-city-enrichment-fund-arts-festivals": {
-      "url": "https://www.hamilton.ca/sites/default/files/2024-09/cityenrichmentfund-Arts-Festivals-2025-Handbook.pdf",
-      "status": "broken",
-      "httpStatus": 404,
-      "error": "",
-      "lastChecked": "2026-12-08"
     },
     "remitbee": {
       "url": "https://www.remitbee.com/help#help-contact-us",
       "status": "blocked",
       "httpStatus": 403,
       "error": "",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
-    "firstontario-credit-union": {
-      "url": "https://www.firstontario.com/about-us/community-impact/events",
-      "status": "blocked",
-      "httpStatus": 403,
-      "error": "",
-      "lastChecked": "2026-12-08"
+    "the-smoke-shop": {
+      "url": "https://thesmokeshopbbq.com/locations/",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "3507583566ac8777",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-11-24",
+      "lastChecked": "2026-12-11"
     },
     "icici-bank-canada": {
       "url": "https://www.icicibank.ca/",
       "status": "changed",
       "httpStatus": 200,
-      "hash": "a14b5df1c497a748",
+      "hash": "0de8a01d2652c660",
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
-      "lastChanged": "2026-12-08",
-      "lastChecked": "2026-12-08"
+      "lastChanged": "2026-12-11",
+      "lastChecked": "2026-12-11"
+    },
+    "ttc-charity-community-events-in-kind": {
+      "url": "https://www.ttc.ca/doing-business-with-the-ttc/Charity-and-Community-Groups",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "545317fb59f5feea",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "canadian-tire": {
+      "url": "https://corp.canadiantire.ca/community/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "error": "",
+      "lastChecked": "2026-12-11"
+    },
+    "maestro-mac-n-cheese": {
+      "url": "https://www.maestromacncheese.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "6f770d60a42d8b6a",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "unilever": {
+      "url": "https://www.unilever.ca/contact",
+      "status": "blocked",
+      "httpStatus": 403,
+      "error": "",
+      "lastChecked": "2026-12-11"
+    },
+    "royal-lepage-premium-one-realty": {
+      "url": "https://www.royallepage.ca/en/office/ontario/vaughan/royal-lepage-premium-one-realty/5460/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "bcae7455e8072bb6",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "salerno-realty-inc": {
+      "url": "https://www.salernorealestate.ca/contact-us/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "74993810c307a6b1",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "atlas-kitchens": {
+      "url": "https://custom-kitchen-cabinets.com/ontario/atlas-kitchens-limited/",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "1948f50e4c677dca",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-11-05",
+      "lastChecked": "2026-12-11"
+    },
+    "romeo-pitaro-lawyers": {
+      "url": "https://www.romeopitaro.com/contact-us.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "248c809fa7c445d9",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "holmes-elite": {
+      "url": "https://seonholmes.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "cb2552436b7de6f5",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "hamilton-arts-week-event-support-grant": {
+      "url": "https://theartycrowd.ca/arts-opportunities/hamilton-arts-week-2026-apply-for-event-support-grant/",
+      "status": "broken",
+      "httpStatus": 404,
+      "error": "",
+      "lastChecked": "2026-12-11"
     },
     "canadian-heritage-multiculturalism-anti-racism-program-events": {
       "url": "https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/events/application-guidelines.html",
@@ -194,108 +295,7 @@
       ],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "the-smoke-shop": {
-      "url": "https://thesmokeshopbbq.com/locations/",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "3507583566ac8777",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-11-24",
-      "lastChecked": "2026-12-08"
-    },
-    "ttc-charity-community-events-in-kind": {
-      "url": "https://www.ttc.ca/doing-business-with-the-ttc/Charity-and-Community-Groups",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "545317fb59f5feea",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "maestro-mac-n-cheese": {
-      "url": "https://www.maestromacncheese.com/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "6f770d60a42d8b6a",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "unilever": {
-      "url": "https://www.unilever.ca/contact",
-      "status": "blocked",
-      "httpStatus": 403,
-      "error": "",
-      "lastChecked": "2026-12-08"
-    },
-    "canadian-tire": {
-      "url": "https://corp.canadiantire.ca/community/",
-      "status": "blocked",
-      "httpStatus": 403,
-      "error": "",
-      "lastChecked": "2026-12-08"
-    },
-    "hamilton-arts-week-event-support-grant": {
-      "url": "https://theartycrowd.ca/arts-opportunities/hamilton-arts-week-2026-apply-for-event-support-grant/",
-      "status": "broken",
-      "httpStatus": 404,
-      "error": "",
-      "lastChecked": "2026-12-08"
-    },
-    "romeo-pitaro-lawyers": {
-      "url": "https://www.romeopitaro.com/contact-us.html",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "248c809fa7c445d9",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "atlas-kitchens": {
-      "url": "https://custom-kitchen-cabinets.com/ontario/atlas-kitchens-limited/",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "1948f50e4c677dca",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-11-05",
-      "lastChecked": "2026-12-08"
-    },
-    "holmes-elite": {
-      "url": "https://seonholmes.com/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "cb2552436b7de6f5",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "mcmaster-student-life-enhancement-fund-slef": {
-      "url": "https://enhance.mcmaster.ca/slef/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "54f9715d07d21af5",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "assent": {
-      "url": "https://assets.assent.com/asset/36f8ed0d-99b8-4eda-ab13-793619053b03/-Report-2025-GRI-Disclosures.pdf",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "dc26718d558c77cb",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "xtm-inc": {
       "url": "https://thecse.com/en/listings/technology/xtm-inc",
@@ -305,7 +305,7 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "wealthsimple": {
       "url": "https://wealthsimplefoundation.com/about/",
@@ -315,24 +315,25 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "salerno-realty-inc": {
-      "url": "https://www.salernorealestate.ca/contact-us/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "74993810c307a6b1",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "molson-coors": {
       "url": "https://www.molsoncoors.com/ca-contact-us",
       "status": "blocked",
       "httpStatus": 403,
       "error": "",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "general-mills": {
+      "url": "https://cd1.generalmills.ca/about-us/faq-main-gmi",
+      "status": "blocked",
+      "httpStatus": 403,
+      "hash": "fe0b00e05179ee6c",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11",
+      "error": ""
     },
     "indigo": {
       "url": "https://www.indigoloveofreading.org/faq/",
@@ -342,47 +343,17 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
-    "lumency-inc": {
-      "url": "https://lumency.co/the-procurement-opportunity-in-sponsorship/",
+    "mcmaster-student-life-enhancement-fund-slef": {
+      "url": "https://enhance.mcmaster.ca/slef/",
       "status": "ok",
       "httpStatus": 200,
-      "hash": "4ad683f9a19bc7d5",
+      "hash": "54f9715d07d21af5",
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "metrolinx": {
-      "url": "https://assets.metrolinx.com/image/upload/v1663240007/Documents/Metrolinx/Metrolinx-General-Partnership-and-Sponsorship-Opportunities-Final.pdf",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "2a23bba399b0ae36",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "pathstone-mental-health-foundation": {
-      "url": "https://pathstonementalhealth.ca/contact/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "da1df41aa390b3e1",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "general-mills": {
-      "url": "https://cd1.generalmills.ca/about-us/faq-main-gmi",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "fe0b00e05179ee6c",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "telus": {
       "url": "https://www.telus.com/en/social-impact/giving-back/community-grants",
@@ -397,7 +368,27 @@
       ],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "metrolinx": {
+      "url": "https://assets.metrolinx.com/image/upload/v1663240007/Documents/Metrolinx/Metrolinx-General-Partnership-and-Sponsorship-Opportunities-Final.pdf",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "2a23bba399b0ae36",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "lumency-inc": {
+      "url": "https://lumency.co/the-procurement-opportunity-in-sponsorship/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "4ad683f9a19bc7d5",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
     },
     "venturepark": {
       "url": "https://venturepark.ca/",
@@ -407,41 +398,7 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": "2026-12-04",
-      "lastChecked": "2026-12-08"
-    },
-    "sobeys": {
-      "url": "https://www.sobeys.com/community-action-fund",
-      "status": "blocked",
-      "httpStatus": 403,
-      "error": "",
-      "lastChecked": "2026-12-08"
-    },
-    "greek-market-cafe": {
-      "url": "https://www.greekmarketcorner.ca/",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "99f563e5c0705ff0",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-12-01",
-      "lastChecked": "2026-12-08"
-    },
-    "scotiabank": {
-      "url": "https://scotiabank.com/content/dam/scotiabank/canada/Final_Public_Facing_Donations_Policy_EN.pdf",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "a8807bfb7af31ded",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "pur-and-simple": {
-      "url": "https://pursimple.com/contact-us/",
-      "status": "blocked",
-      "httpStatus": 403,
-      "error": "",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "deloitte": {
       "url": "https://www.deloitte.com/ca/en/about/governance/canada-impact-report-2024/society/our-communities.html",
@@ -451,7 +408,51 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": "2026-11-26",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "greek-market-cafe": {
+      "url": "https://www.greekmarketcorner.ca/",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "99f563e5c0705ff0",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-12-01",
+      "lastChecked": "2026-12-11"
+    },
+    "scotiabank": {
+      "url": "https://scotiabank.com/content/dam/scotiabank/canada/Final_Public_Facing_Donations_Policy_EN.pdf",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "a8807bfb7af31ded",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "sobeys": {
+      "url": "https://www.sobeys.com/community-action-fund",
+      "status": "blocked",
+      "httpStatus": 403,
+      "error": "",
+      "lastChecked": "2026-12-11"
+    },
+    "pur-and-simple": {
+      "url": "https://pursimple.com/contact-us/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "error": "",
+      "lastChecked": "2026-12-11"
+    },
+    "pathstone-mental-health-foundation": {
+      "url": "https://pathstonementalhealth.ca/contact/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "da1df41aa390b3e1",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
     },
     "made-good-riverside-natural-foods": {
       "url": "https://www.madegoodfoods.com/pages/giving-back",
@@ -461,7 +462,24 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "assent": {
+      "url": "https://assets.assent.com/asset/36f8ed0d-99b8-4eda-ab13-793619053b03/-Report-2025-GRI-Disclosures.pdf",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "dc26718d558c77cb",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "sport-chek": {
+      "url": "https://corp.canadiantire.ca/community/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "error": "",
+      "lastChecked": "2026-12-11"
     },
     "yoga-bodies": {
       "url": "https://yogabodies.ca/contact/",
@@ -471,24 +489,7 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "sport-chek": {
-      "url": "https://corp.canadiantire.ca/community/",
-      "status": "blocked",
-      "httpStatus": 403,
-      "error": "",
-      "lastChecked": "2026-12-08"
-    },
-    "corus-entertainment": {
-      "url": "https://www.corusent.com/faq/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "99b2267829a18520",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "best-buy": {
       "url": "https://www.bestbuy.ca/en-ca/about/sponsor/bltad7375c14d907409",
@@ -498,7 +499,7 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "carbon-steel-profiles-limited": {
       "url": "https://www.carbon.ca/contact/",
@@ -508,17 +509,7 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "that-pretzel-dough": {
-      "url": "https://thatpretzeldough.com/contact-us/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "6d40f92b9d92ff82",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "sanremo-bakery": {
       "url": "https://sanremobakery.com/contact/",
@@ -528,7 +519,27 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "corus-entertainment": {
+      "url": "https://www.corusent.com/faq/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "99b2267829a18520",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "that-pretzel-dough": {
+      "url": "https://thatpretzeldough.com/contact-us/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "6d40f92b9d92ff82",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
     },
     "mlse": {
       "url": "https://events.mlsefoundation.org/Static/Faq",
@@ -538,24 +549,7 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "p-g": {
-      "url": "https://pg-lex.my.salesforce-sites.com/CarehubStandalone/articles/en_US/FAQ/will-p-g-sponsor-our-event",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "e1f6f95fe537ede5",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-11-09",
-      "lastChecked": "2026-12-08"
-    },
-    "nestl": {
-      "url": "https://www.madewithnestle.ca/help/sponsorship-donations-request-canada.html",
-      "status": "blocked",
-      "httpStatus": 403,
-      "error": "",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "pepsico": {
       "url": "https://www.pepsico.ca/contact",
@@ -565,28 +559,8 @@
       "deadlineHints": [],
       "firstSeen": "2026-11-26",
       "lastChanged": null,
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-11",
       "error": ""
-    },
-    "oak-ridges-food-market": {
-      "url": "https://www.concordfoodcentre.com/contact-us-store-info/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "956299be4693c786",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "kraft-heinz": {
-      "url": "https://www.kraftheinz.com/en-CA/groceriesforgood",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "f70fc68d93c3b563",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-11-12",
-      "lastChecked": "2026-12-08"
     },
     "bell": {
       "url": "https://www.bce.ca/contact-us",
@@ -596,44 +570,14 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
-    "ssense": {
-      "url": "https://www.ssense.com/en-ca/customer-service/contact-us",
+    "nestl": {
+      "url": "https://www.madewithnestle.ca/help/sponsorship-donations-request-canada.html",
       "status": "blocked",
       "httpStatus": 403,
       "error": "",
-      "lastChecked": "2026-12-08"
-    },
-    "first-capital": {
-      "url": "https://fcr.ca/company/about-first-capital/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "1fe955ab41981d22",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "cibc": {
-      "url": "https://www.cibc.com/en/about-cibc/corporate-responsibility/community-and-sponsorship/funding-guidelines.html",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "b3e2430c484e6c16",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "green-apple-dentist": {
-      "url": "https://greenappledentistry.ca/contact-us/",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "ec3d331e8685d584",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-11-26",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "interac-corp": {
       "url": "https://www.interac.ca/contact-us/",
@@ -643,14 +587,34 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
-    "chatime": {
-      "url": "https://chatime.ca/franchising/",
+    "oak-ridges-food-market": {
+      "url": "https://www.concordfoodcentre.com/contact-us-store-info/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "956299be4693c786",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "p-g": {
+      "url": "https://pg-lex.my.salesforce-sites.com/CarehubStandalone/articles/en_US/FAQ/will-p-g-sponsor-our-event",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "e1f6f95fe537ede5",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-11-09",
+      "lastChecked": "2026-12-11"
+    },
+    "ssense": {
+      "url": "https://www.ssense.com/en-ca/customer-service/contact-us",
       "status": "blocked",
       "httpStatus": 403,
       "error": "",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "goodlife-fitness": {
       "url": "https://jobs.goodlifefitness.com/giving-back",
@@ -660,27 +624,17 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
-    "beyond-meat": {
-      "url": "http://beyondmeat.hellosponsor.com/",
+    "cibc": {
+      "url": "https://www.cibc.com/en/about-cibc/corporate-responsibility/community-and-sponsorship/funding-guidelines.html",
       "status": "ok",
       "httpStatus": 200,
-      "hash": "0955a055dc7a57f7",
+      "hash": "b3e2430c484e6c16",
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "saje": {
-      "url": "https://www.saje.ca/pages/contact-us",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "24948a391411ea20",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-12-08",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "volkswagen": {
       "url": "https://www.vw.ca/en/about-volkswagen/contact.html",
@@ -690,17 +644,64 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
-    "tiffinday": {
-      "url": "https://supportontariomade.ca/manufacturer/toronto/tiffinday-8740925-canada-inc",
+    "kraft-heinz": {
+      "url": "https://www.kraftheinz.com/en-CA/groceriesforgood",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "f70fc68d93c3b563",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-11-12",
+      "lastChecked": "2026-12-11"
+    },
+    "chatime": {
+      "url": "https://chatime.ca/franchising/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "error": "",
+      "lastChecked": "2026-12-11"
+    },
+    "green-apple-dentist": {
+      "url": "https://greenappledentistry.ca/contact-us/",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "ec3d331e8685d584",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-11-26",
+      "lastChecked": "2026-12-11"
+    },
+    "beyond-meat": {
+      "url": "http://beyondmeat.hellosponsor.com/",
       "status": "ok",
       "httpStatus": 200,
-      "hash": "e63db2e5b8e501ad",
+      "hash": "0955a055dc7a57f7",
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "inter-academy-toronto": {
+      "url": "https://interacademy-toronto.com/contact",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "9389716418f1193f",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
+    },
+    "saje": {
+      "url": "https://www.saje.ca/pages/contact-us",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "5762be84a4ffe1dc",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-12-11",
+      "lastChecked": "2026-12-11"
     },
     "made-by-roka": {
       "url": "https://supportontariomade.ca/manufacturer/richmond-hill/made-by-roka",
@@ -710,27 +711,27 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "tiffinday": {
+      "url": "https://supportontariomade.ca/manufacturer/toronto/tiffinday-8740925-canada-inc",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "e63db2e5b8e501ad",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
     },
     "so-supple-organics": {
       "url": "https://sosuppleorganics.com/pages/contact-us",
       "status": "changed",
       "httpStatus": 200,
-      "hash": "65c936a3d41a0f1d",
+      "hash": "21a921b896445f27",
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
-      "lastChanged": "2026-12-04",
-      "lastChecked": "2026-12-08"
-    },
-    "skin-to": {
-      "url": "https://skin.to/",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "2cebbd3a5ac3f05c",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChanged": "2026-12-11",
+      "lastChecked": "2026-12-11"
     },
     "bambeau": {
       "url": "https://bambeau.ca/pages/faq",
@@ -740,17 +741,7 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "mcmaster-oce-catalyst-grants": {
-      "url": "https://forms.cloud.microsoft/r/k8m0Y3LHzB",
-      "status": "ok",
-      "httpStatus": 200,
-      "hash": "d5c60909d771a25c",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "hamilton-cef-communities-culture-heritage-new-projects": {
       "url": "https://www.hamilton.ca/sites/default/files/2025-09/cityenrichmentfund-Cultural-New-Projects-2026-Handbook.pdf",
@@ -760,7 +751,27 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "skin-to": {
+      "url": "https://skin.to/",
+      "status": "changed",
+      "httpStatus": 200,
+      "hash": "f5938c0d31080926",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": "2026-12-11",
+      "lastChecked": "2026-12-11"
+    },
+    "mcmaster-oce-catalyst-grants": {
+      "url": "https://forms.cloud.microsoft/r/k8m0Y3LHzB",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "d5c60909d771a25c",
+      "deadlineHints": [],
+      "firstSeen": "2026-10-29",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
     },
     "alterna-savings-corporate-sponsorship": {
       "url": "https://www.alterna.ca/AboutUs/Community/Sponsorships/",
@@ -770,17 +781,7 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
-    },
-    "canadian-heritage-celebrate-canada-multiculturalism-day": {
-      "url": "https://pch-financement-funding.canada.ca/en-CA/",
-      "status": "changed",
-      "httpStatus": 200,
-      "hash": "959f6d6d4d065fbf",
-      "deadlineHints": [],
-      "firstSeen": "2026-10-29",
-      "lastChanged": "2026-11-19",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "hamilton-community-foundation-open-grants": {
       "url": "https://www.grantinterface.ca/Process/Apply?urlkey=hamiltoncommunityfoundation",
@@ -794,14 +795,7 @@
       ],
       "firstSeen": "2026-10-29",
       "lastChanged": "2026-12-04",
-      "lastChecked": "2026-12-08"
-    },
-    "meridian-credit-union-good-neighbour-program": {
-      "url": "https://www.meridiancu.ca/about-meridian/community/community-sponsorships/good-neighbour-program",
-      "status": "broken",
-      "httpStatus": 404,
-      "error": "",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
     "msu-sponsorships-and-donations": {
       "url": "https://msumcmaster.ca/sponsorship-and-donations_2026/",
@@ -811,7 +805,17 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
+    },
+    "meridian-credit-union-good-neighbour-program": {
+      "url": "https://www.meridiancu.ca/about-meridian/community/community-sponsorships/good-neighbour-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "574addbca20c0e92",
+      "deadlineHints": [],
+      "firstSeen": "2026-12-11",
+      "lastChanged": null,
+      "lastChecked": "2026-12-11"
     },
     "nanak-foods-community-sponsorship": {
       "url": "https://nanakfoods.com/contact-us",
@@ -821,17 +825,17 @@
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
-    "inter-academy-toronto": {
-      "url": "https://interacademy-toronto.com/contact",
-      "status": "ok",
+    "canadian-heritage-celebrate-canada-multiculturalism-day": {
+      "url": "https://pch-financement-funding.canada.ca/en-CA/",
+      "status": "changed",
       "httpStatus": 200,
-      "hash": "9389716418f1193f",
+      "hash": "46f65c0443f99d13",
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
-      "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChanged": "2026-12-11",
+      "lastChecked": "2026-12-11"
     },
     "mcmaster-eio-s4e-edia-community-event-microgrant": {
       "url": "https://equity.mcmaster.ca/s4e-microgrant/",
@@ -845,21 +849,228 @@
       ],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-11"
     },
-    "royal-lepage-premium-one-realty": {
-      "url": "https://www.royallepage.ca/en/office/ontario/vaughan/royal-lepage-premium-one-realty/5460/",
-      "status": "unreachable",
-      "httpStatus": 0,
-      "hash": "bcae7455e8072bb6",
+    "first-capital": {
+      "url": "https://fcr.ca/company/about-first-capital/",
+      "status": "ok",
+      "httpStatus": 200,
+      "hash": "1fe955ab41981d22",
       "deadlineHints": [],
       "firstSeen": "2026-10-29",
       "lastChanged": null,
-      "lastChecked": "2026-12-08",
-      "error": "timeout"
+      "lastChecked": "2026-12-11"
     }
   },
   "leads": [
+    {
+      "title": "McMaster researchers receive $1.7M to co-develop family skills strengthening program with Indigenous communities in N.W.T.",
+      "link": "https://news.mcmaster.ca/mcmaster-researchers-receive-1-7m-to-co-develop-family-skills-strengthening-program-with-indigenous-communities-in-n-w-t/",
+      "source": "McMaster Daily News",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "via": "McMaster Daily News"
+    },
+    {
+      "title": "$1.3M grant brings next-generation antibiotics closer to clinical use",
+      "link": "https://news.mcmaster.ca/1-3m-carb-x-grant-brings-next-generation-antibiotics-lariocidins-closer-to-clinical-use/",
+      "source": "McMaster Daily News",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "via": "McMaster Daily News"
+    },
+    {
+      "title": "Opinion: India-Canada and the Circle of Trust - South Asian Herald",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xX0JWOS1QemJudHE1OUU5akV1YzRNVkdHVHRUc0VDbTkwbzVyUTZqOFl3VVRGN0w1b3RaOFFoWDJabVBfNEhGMmhZVjFRUU5WZTRFcVRNb0U1VFcteXBUMEQ2WXUtT3hxcGw2ZnBpN1ZCYm1ZQWFZTzl5Nm45RVk?oc=5",
+      "source": "South Asian Herald",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "via": "News: South Asian cultural event sponsorship Canada"
+    },
+    {
+      "title": "Lilly Singh hosts sixth annual ‘Love & Light’ Diwali party - New India Abroad",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0NCMVhzMEhMMkxkY3A5Ml9tNEx5Y3NPY1pLeUxZaDZJWUpKaW9qdFJQZFZmUUk0Z0IxYmdOMEFSS1RGb2kzenhxNXFJLUFKdEpDUlVKeUpCajBxbUtIbk14ejJZMUZBbmdOTUVSOG9URGpyYlJITUNHdXRVYjlPZkkzRWtpX1dLNTlweXNYWGxWUGFHTFBadkNEdFQtY0VmOVlZ?oc=5",
+      "source": "New India Abroad",
+      "published": "2026-11-14",
+      "found": "2026-12-11",
+      "via": "News: South Asian cultural event sponsorship Canada"
+    },
+    {
+      "title": "US Immigration Curbs Could Push Jobs to India, Cost Economy $668 Billion, Study Warns - South Asian Herald",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPempEdnFRYmhxN0FVWDJ3MmFSRHl6OF9hTWRqREdXdDljYnpZWkFKMHhSeW5HVkRJR09kNGJmRWo3ajYtQzJqUkZoWEVHdjNKc3YzT2lDUG9lcXM5TnlJc3U5d3FaT2VXUEp5RkVsUlBhRzYxbjdlSVlWVTFHX0ROZGVESDhYdnRyZElVRHBQcDZLZ0Q3Yk5RSkdGWUZyRTRfN2Y0THJtcVdDaW52RmpNcHBB?oc=5",
+      "source": "South Asian Herald",
+      "published": "2026-11-13",
+      "found": "2026-12-11",
+      "via": "News: South Asian cultural event sponsorship Canada"
+    },
+    {
+      "title": "Ontario’s underfunded post-secondary system turned international students into a financial lifeline - Kenora Miner & News",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQUlqZXdNNHktTUNISGRqZzRRVE1GS2ZSeTlmaU91OWJnQklwZFdYTjZFUTVjNWZYYkJkbk8tLUMwZGtFUVl6OE15bkI3VWl6ajJVUzdVenB5MVVEdVhPMHlnUzdOQlBxMU9uMU50SEoyRlYtUkJhOVlheE0zbm45dlBrc0FCTmd6c1RQQU9MSDdEeEI0bGdudFhLcVlhMEw0cllsc01uS01MZUYtZGRlWXhobGxrX1E5U2VJNk5GTW5Xd2tUMUl2RHd6c1dyZGg5OVo1RnR6emhVaWlmTVQyQkoxVVgzZzNmYWFheHdYWDdEdUswR3NWeldvb1N2dXNQWmZPY0pHQk11ZThPaHNsRWkwaWd0Sms4QXJ4WWpLV0RhRG9STkg4?oc=5",
+      "source": "Kenora Miner & News",
+      "published": "2026-11-16",
+      "found": "2026-12-11",
+      "via": "News: student club grant Ontario university"
+    },
+    {
+      "title": "Laurier Students Join Province-Wide Walkout Against OSAP Changes - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LSU1IazVmeW9ZcnI0aTRCQkxiZ0pLNGxzQWloZTFJMlNQYVhiUUp5U1BzWEoyRWRYd3pjajBYRzE0TWlqenJqTWJ5al9hVnRGWGhPVzlqNEtyTzZtSE8yc01lbjN3UVl3OE0wbGdId0JydEx0Q2tyMVNnQXZyVlk?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: student club grant Ontario university"
+    },
+    {
+      "title": "Ready, set, skate: Opening date announced for new Hamilton Community Ice Rink - The Independent Record",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV29fanBaWUoydnF1RDdtWm5EMTNtdThhTlV6enM0d0JNYW5PWEtjeDdmZ0dfSmtFWEdXZWEyazlNNkVmSkw2U0RVam1ObjhfSnhOclZPelRDbERyX29CZUh4UzRkZXZxUmtaQTZOR0JwN0xnNVVQNnJzNElDa2xpelJQZnlPaF9ZTzB6WWd5MmY2ZTRQ?oc=5",
+      "source": "The Independent Record",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: Hamilton community grant applications open"
+    },
+    {
+      "title": "Iowa Honors Hamilton County's Hill Family With Wergin Good Farm Neighbor Award - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmlBSWl2SHp0RmFyWF9ZTnE3NWM2VFB3YU9QaXZEdjl5N2dOZmFiS3Z0aml6Nk5uaTd2SGdSZEFDQzh1dHZhckQ0Rnc4VWJvUElxcXFkU3ZsbWJZekg2QTluSEdpOS1oVTF1NUY1MDNDaXRIU0k1TzltdWh0MGJMMHV3bEMwUGp6UDQxUFFwNnpFdw?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "via": "News: Hamilton community grant applications open"
+    },
+    {
+      "title": "Kawartha Lakes Arts Council announces inaugural recipients of Creative Futures grants - kawarthaNOW",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbDQzdHFVbEMwRnRGQVNvV1J4NThuVEVxaUJUaDlCR0N2a1AySWJKUEtCeHNxQlJDeWJUSnVtQmE0dlFwcmFtTXQtRklhQzBlNkRJX25kZUtabXkzMkdXZEs1bUVmSTlvQm5ueUhLZTR6NkM0SzZDS2tDRXFLd19lTlJLY01oYU8tQlBOMjlxWVdFQTRmZlA0MHlGUWJXTzVqMDhGRWx4N1FxYUNnaFNKTU9yeDFOYU1uV3FWYkpn?oc=5",
+      "source": "kawarthaNOW",
+      "published": "2026-12-03",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Alberta arts organization shutting down due to funding challenges - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0dBV1Y5MG00R2pHWkEzaGl5dzE4ZlRBS3hYTUNqZlpTNW9jRXNZT2tLQkhXdGhGNV9DdngtRDRTY25rdGlNaTAwdkNIRm84QW9hQm5Cbk5qbUstYUJUdUhrd2pNd1I3Z2hUT25pcjJWTzA5SzljRzBjN2tqbjg0U2JQemdKTm1sc3FwUXNHbmxTNW9TNmkwZ3dQS3R5UW9ydUtpSlV3c216QQ?oc=5",
+      "source": "CTV News",
+      "published": "2026-11-11",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "2026 Winter Funding Opportunities for First Nations - Coast Funds",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92VWZrTUhKLVhmS3E4VG9oNGY1MGpGTFNRS0ozTm1uZllfZ1B1TDdKM0hrMUtFbm5Qb1dWUFFrTThka25XUnR6aFdzRk9zeFltd2NWeklLMWg0WVpxcWs5b3lGdw?oc=5",
+      "source": "Coast Funds",
+      "published": "2026-12-07",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Arts Council Defunds Journal After Zionist Backlash To Poem - The Maple",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMW94Rm5YZERGQWVSdUdSSmZQcnRHU2ZFMHptQkZITjdRbHFkdzlfZ25mcFFGZjZUZnp5S0x0Z0ZCd0YxclJQaWxfMXBWVnl5ZUd4R0tpazZBa1FPMW81UGg3RkZtb3ZUVmZZeVNDWVJxX2p6OUE0eWxfOThESzdON2o0UlNmYTNTbGpxbkpfVjFUTmc?oc=5",
+      "source": "The Maple",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "LaSalle Council Opposes Grant Application For Vollmer Centre Expansion - windsor news",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0wSGpHSXIzUGJ5VDhxR3dqYlVhZHVfQUhzcUNTdkJiLXR4RnV1bHpUN3hIc2RnLVZyUEFIdldfUjhXSFdNc2c?oc=5",
+      "source": "windsor news",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Good morning, Nickel City! Here are some stories to start your day - Sudbury News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcHk2bUxWNUVSM3pnSlBObHVlYlQtcjZUZ1Uyd3FnQUtfanVKMDF0eWljWHRBV2JJcFZqOHhtNlNUcmwzLVBNTHIzaENtU1BYZmJCVDdjVEl1Rm9qX3p0UE55MVpVeWtDamF1VENvOVJSeTcycDgwZ3dJRThBLW45UTVRSG90SF9GNVJpN3BfUVZIRTlmSVg5dVpHemlUNFhzbXNsQ09wZ3Jqc2xhTzNHbUp2bnlabl9mSlE?oc=5",
+      "source": "Sudbury News",
+      "published": "2026-12-10",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Nearly $100K in Arts Grants Available Across Finger Lakes - Finger Lakes Daily News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSXdhNERwaWNjdGFlU1NHRExRWGpFNFBxcTdVRnZ4VGhtTUg0VUFFcHNwc29nRjVmSHVHbFBheWFucHoxYVZxczV6U2JvY1dma0podjBSeFQ4T0tnTUpiMnplTnFxaExZU05FTGwzV1BpdkZkcHpzX210bVpKVDh3OGctREpjVWpRTXI0RVpyaDNnUURaOHJDV21VOFl4R2hVZFE?oc=5",
+      "source": "Finger Lakes Daily News",
+      "published": "2026-11-24",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Ontario Arts Council Discontinues Northern Arts Projects Grant Program in New Funding Model - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0p5aHplcDJoNnoxYUotNm5vMHd1YmFZZktyOTE5S0lnSDd4NGp2bV9vS0ZYbWJLczBTN2pWMlRROUZ1Tlh6TExxLTNseVJ2LVhsWWg2dHFQYTVaSWhjeWROa3VteTN2emEwaEpMNDBpTDhXQnB4dVdyelRXZVVuLWw1M0s1dzNhTU50a1FEM1dkOGdvc3M3ZGdwbll2aUdzcUlNQUJFUndNNEQwZUdZXzl4ZGktaTlV?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Greater Sudbury Ranks Fifth in Ontario for New Detached Additional Homes, MPAC Reports - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUFMbVJoODd0a2lrWkdSVVpxajF6MEhaOGJGUjZzNHpnWnBwQ3NPanNZaHdrNVdSQWFWTHVGeUUyNXFudXdCSm1PVHdNWUxsdnRnX1ktN2N1MWFVT1N6SXQ2N3ZYVm9IWFNQWlBhZnp6LW9Temh6NGUzVW1lMVFydXJadjY3UHlZa0VFTFY3ZGotY0JUMUhFMjdjR29fMFBpVkR0ZFhlLTVmWmM?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Lasalle Student's Bake Sale Raises Slightly More Than $800 for Health Sciences North Foundation - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOREpfUkhoSXZlUjd4c3EwYWFOUjhnU0lSeERrNEpyU25YSi1LcFB0QmRaWms5eDV4ZXlzNVA2LWRzUFMyOFcydGUwVHMwaDZEaWpBVkdzY055NTlZOU01M1pITFhGZkFVanc4Ul9hWTVDdlNpMVNOWExFakw0dGwxZGk0dlpiUGJlejc1TlFlbGI5VmpYOGtXeEVYUUdWSDBjOVZ2VDZERHZ0LWpB?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Windsor-Essex Catholic Board Seeks Provincial Funding for 450-Student East Riverside School - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRWtGRkZuTlVVWXJFQm9lX0t2d0k0ZEpKQ3hNckx0UV9zZ040NUh0el9VT0swd1pkOWJNRGJKa1Y5VU9xcXJ6NlhSZFQ1bzhKbUlISWxPbkl1SHZ4WXd3VU8ydmhGZ082RDkzLWdlOXpzODd0ZWJveU1wck1KOFNraG52U3dpQlhHQ3lqM2V4dEM4ak4tcTlhN3RxWVRKQ2JMd24xaw?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Caesars Windsor Cares Backs Windsor Symphony - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeWFzVEk5cGFkVjJZV1pYemhyVzhoYXROV0sya2FvQ3pTMGlpb1ZudURxa0JCQjIwZ0ZmVGtWcFBqRnhJUUVZODFUclZiYzV3MTY2Rmg3blFIY1JQTUE2Q1E3Mk5fc0w3Mk1EdFQ0SHh6bG5IcjlibUJGbENPRjhMcVd6VUoyYnRoX21YMHpOaWFVdUtldXpUajdDd1JQUVlaQnU2NHRB?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-08",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Greater Sudbury Police Ticket Vehicle Owner $490 for Passing a Stopped School Bus - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGpUNTMtTDlFVjBTOTBqMGU4TnpCdEFYUEk4eXV3QmRRNDIxWFJKakJPVVY1cjItNUhkX0lxdEQ2U2xqMHZWc2VzalY0ckdaU0c1aXBxSGt0NVZtcjBOVnN6WWk4NWxubUNJVlhnS0tzaG5Pc3htVHl3ai1NbVdBQ1p0aWItb3FCV1NudTB6ZVhHNDZJUVE1TnJaNTcwYWhlRnlz?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Windsor Council Funds Route 1000 Through 2027 - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU092d3VuNjhEUUhEX3JySzJlcjlGZDNHbDdpS3l3QUEzdDhvUjVYdmxiWFhaUW9taDQxV2xxWFljV0xxejlwcEh3cXdfc2hZc1ZDS2pncHJmTm4zYjFvWnNtcDU3dnYzMUIyUmhCNVFqcjBNX3B4N052T0lfaEFOZm5EeV9YRHJxRXFMLTR0QzIxZHA4?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-08",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Windsor Council Moves to Designate Four Heritage Properties - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjJzZmhzT0FWUzV4clZFTS1vSWtraHFTSmk1Y0VnNWw1Y29vUzVLRVRPdllWRldyNnhQMTZtMzg1UDhkb2RLd3JzSDRuLWNfaUdva1BRS2RJN0czZ2N5eDBtZWNPMFJCeEhiYzY4RUtpM0MwelVGOVVCUFhwYm1aUFN0UDhrVU43WHV3eDY5T1N3bXJQZldpU0FSdno0N0UxX2JpVjRrOA?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-08",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Windsor Council Designates Walkerville as Heritage District Covering More Than 700 Properties - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2ZXZE9nS0NrOGx6LS1iWm1CVEI2S3ozRUZfYVg5bGM0WTFpaWFYTkVVZmNzOVZZM3JpRkJma1dmNEpsRVpQemp2VC1sa2RfdmZwZHFpdmJzamE5RnotMHpsLV85cTRfS25nZW56YUZvLWttbl9uNEJkSElYUmhZWGZYVi1RZmZjaFZIN3VkTlEtOTUxV3ZDdm5rMWppcmNuZjRTZw?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-09",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
+    {
+      "title": "Larry Horwitz Elected Chair of Wyandotte BIA - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmdBcGJhQ0hhZENmVUNaay1pcnFzbGNTdkVObkhNeHMzN2hWR1JrN1FCalA5anc3MEJoUWhTaXZhTERtdTBSSjYxeF84SHA3Q3NLNlM0b3NYc3U5TTFDQ3d1SnllekgxUHRkam1LX1pCcnItVjFFZDk3amJaMWVRRkNXNlRrbHowenpsNTA5U1haUUdDeGZpWTF3?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-12-08",
+      "found": "2026-12-11",
+      "via": "News: Ontario arts council grant deadline"
+    },
     {
       "title": "Call for Nominations: Honorary Degrees",
       "link": "https://news.mcmaster.ca/call-for-nominations-honorary-degrees-december-2026/",
@@ -2250,214 +2461,6 @@
       "source": "Global News",
       "published": "2026-10-07",
       "found": "2026-11-02",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "Ontario faculty call for restoration of student grants and more postsecondary funding amid economic hardship - GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOU3lDemNVemQ1TXNtcEkxTDA2ZVdseS1NMHkxNnE0Y1lXSFlVSEstRG5MME5qUDNUQndTWFBPR2xpYjFfYV9UR09CUWhZZ2VMTjhWNnlxdm05UVhwZW1LcWpOR1dIb3hoWWJ1Q0NDaFVsQzNzZ1NPcmlPaHZtN1dUTFlWdUdkdFZ6WW5FeEpwZGM2dUUzZ3ViSmEySlpFemZrUFFUQ21xaUhGNGQtWURDZzFEQ0p0bTd1SDBhaTNHMTdaSURJNWlWaVplTlVvWVZRUnhUbGhxamFJSEJscHJIVHdnSDc4QWJ6cFZES25CS0M2Z05VT1hsMEpaam9GeVlaMElPLUhoSHpYZ1Jt?oc=5",
-      "source": "GlobeNewswire",
-      "published": "2026-10-29",
-      "found": "2026-11-02",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "Cultural Hotspot Funding Opportunities - City of Toronto",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdGR0UU1fQ3YxUUtIMFo5bllfNW9ERjQ5YmRaMkRrYWNuZk1GS184NjRYQ0ZXWG8yTTZxS1pkT00zenFIUU9NQXVEd0ZBbUd3MThRQUJHdUlIWkhXSkU4VUtBRDRkUGs4SFk3ai1oRFVvMFgzWnlwTGdFTXI5YUloUThEb3gzc0Zaa1pkNVNxdWp2c3I0bmRwZUp4X1hMMWFLdmg2TmdweHE2UXhVX1Rj?oc=5",
-      "source": "City of Toronto",
-      "published": "2026-10-07",
-      "found": "2026-11-02",
-      "via": "News: Ontario arts council grant deadline"
-    },
-    {
-      "title": "75 years later, Hamilton Community Foundation is still betting on the city's future - Journal-News.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNjNFZUJTdmRFRDRMQXpWT2d4MkxUVHVES1NHMmEyM2RlcGx5V3E3S25wdjJhZ0F3S25lWlNsM0JDbDhNX0xsZ21vNFBrYmdmbDJ4TDN2NEFNWHRRUE5hLTNBdnpuUU03ZHhMdVAySmMyM1g1UmRPMk8wcVdZdjJ1RlhxTktBR0p2eXFxaHpFRG0?oc=5",
-      "source": "Journal-News.com",
-      "published": "2026-10-21",
-      "found": "2026-11-02",
-      "via": "News: Hamilton community grant applications open"
-    },
-    {
-      "title": "Youth Grantmakers open applications for new cohort, respond by Nov. 10 - The Desert Sun",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUGZHLTRRN0p5cTVHdktENFJkRm1PZURVYTlCcXJVaHBTQm5uNUNWQmhsVFhGYjAtWllvMXZLcE5kNEg5dTFJanJJNjZ2dWxzRXQtR2t6SldSdHlVd3Y5VzNFNFJ4cWVVTVRSR0NoVEpCaW1SZHE3RGlWSFBUYmZiUG02UTFVdVM5TjQyUXlRQW5ibUlSV3plQjlRbHJOY244NjVWdHpkS1Q3NkxoNGlLa1lIVHk2b0ItbnkxWkxkd1lrclhyeUlLMTU0ZTc1d2pyeVpiT0tXanFWQllEWm5PRFBHenVfbGJ0Ym1aOEs3bWV6WF93Z2FaMEpfUWU?oc=5",
-      "source": "The Desert Sun",
-      "published": "2026-10-30",
-      "found": "2026-11-02",
-      "via": "News: Hamilton community grant applications open"
-    },
-    {
-      "title": "Community Development Block Grant Process Underway in Loudoun - Loudoun County (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBub2NtOE90NnhTUFlSMWttYk41RnhrbzNDM3hmNTBGaDVBWVE5Z0VRdzZRRkF4NXBqeXJJX192aDUtV0g4OC1jT0tHM2xvQUZzNXBtQ3NreGpyRHRPczZF?oc=5",
-      "source": "Loudoun County (.gov)",
-      "published": "2026-10-23",
-      "found": "2026-11-02",
-      "via": "News: Hamilton community grant applications open"
-    },
-    {
-      "title": "2026/2027 Students of Distinction Award",
-      "link": "https://msumcmaster.ca/sodrecipients/",
-      "source": "McMaster Students Union",
-      "published": "2026-06-29",
-      "found": "2026-10-29",
-      "via": "McMaster Students Union"
-    },
-    {
-      "title": "McMaster Students Union to Host Rally on Post-Secondary Affordability",
-      "link": "https://msumcmaster.ca/mcmaster-students-union-to-host-rally-on-post-secondary-affordability/",
-      "source": "McMaster Students Union",
-      "published": "2026-02-25",
-      "found": "2026-10-29",
-      "via": "McMaster Students Union"
-    },
-    {
-      "title": "2025/2026 Student of Distinction Recipients",
-      "link": "https://msumcmaster.ca/sod/",
-      "source": "McMaster Students Union",
-      "published": "2025-07-10",
-      "found": "2026-10-29",
-      "via": "McMaster Students Union"
-    },
-    {
-      "title": "Message to the McMaster community regarding the National Day for Truth and Reconciliation",
-      "link": "https://studentaffairs.mcmaster.ca/message-to-the-mcmaster-community-regarding-the-national-day-for-truth-and-reconciliation/",
-      "source": "McMaster Student Affairs",
-      "published": "2025-09-29",
-      "found": "2026-10-29",
-      "via": "McMaster Student Affairs"
-    },
-    {
-      "title": "This is a celebration of Uganda in Canada - Asian Pacific Post",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tam14UUFvS0NKZ2dORUhfOW5rbXNGbHNmTjNhTTdqMHBIZkV2Nld3SUxJcWZTRDlIY2NZb2FNUktzd19DVGhSV29tZGNOVjhqSG5PQ3lGZDJVb01rSDlWeXhnOWFUUkUyb3J6TXZienc0MzRTTUJPU3VXRXh4Zw?oc=5",
-      "source": "Asian Pacific Post",
-      "published": "2026-10-06",
-      "found": "2026-10-29",
-      "via": "News: South Asian cultural event sponsorship Canada"
-    },
-    {
-      "title": "Bridgewater Commons, Renascent Media Host Third Annual Diwali Celebration - South Asian Herald",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDYzWG9Ga1BuZUFTMUY2Nm93NklqX09KbVJKY25hVGRnUml5VDh6a096Y3ZydTFISVJfelNscDNvN3ZNWk1lTTlHczJFcHBRMndBbEF6U2lnZk5ZU0ZQM24yTTd5R2VUa3prbEFUeUZKWF9tQmR2aVM4a0xrM3laWGRFMkhaVXlsbUFoMVBFWHFOUHVPUUlBWXN3b2hLM3k3WGhGRg?oc=5",
-      "source": "South Asian Herald",
-      "published": "2026-10-28",
-      "found": "2026-10-29",
-      "via": "News: South Asian cultural event sponsorship Canada"
-    },
-    {
-      "title": "10 Largest Cities in Canada by Population and by Land Area - HowStuffWorks",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vN05hNE9NYkNXSDF6WHZrcmc4aUlzLWEtZ2RHRkhCVi0xcnotWURlSmo4empDbzNFMGtSSlAxd05Ga2FHb3hHOW5tOXRiMk96ZTVJMVNaU0s2Q1pTcXlqOUk0Umx0cnQzelhXTHVPLTJFS2pxUHF2Sg?oc=5",
-      "source": "HowStuffWorks",
-      "published": "2026-10-20",
-      "found": "2026-10-29",
-      "via": "News: South Asian cultural event sponsorship Canada"
-    },
-    {
-      "title": "The Mighty Muse and Tongues on Fire Focuses on Independent Cinema from South Asia at Industry Day - South Asian Herald",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMC1fQWpwNXB5Zl9RNkItOFdBYjVYY21uMC1JZHVDZTM1SUFLLU9DV2d1Q0ItNHJjSDZTTFBLX2lwQ2Z0blJnLVRUQTZENDlSSFFvZ0cwN3BDQThhcjVROVl0SGdzOGwteFBrWHd4NU9TbFNaaFkwMVp6akRfazhyTk9NWkxsY2lPX2FoVUJkckt1ajZwQjlzWWZ3U1pHdENuR090cjRTTk9UWmFNNEhtOExvSDlmY0IzUUljXy1KbXFmV0ViVWc?oc=5",
-      "source": "South Asian Herald",
-      "published": "2026-10-29",
-      "found": "2026-10-29",
-      "via": "News: South Asian cultural event sponsorship Canada"
-    },
-    {
-      "title": "Canada’s immigration policy is undermining diversity - Todayville",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVVBcWhycVhVaUdPWnBFY1ZXVDgtc19PMEYxVUJQRGwzeXE4UGhfSkpHT0ZfZWdQYmZ4RTFNMGRrU1AtMmNUb3NjTURoeWJjUXc2OXhFVjVMck9pWFhncE8zdnlPSzZvNE5yOFJsNWpVWmxpOFplWjQ1S0lfR0RYU2FELWtNX0tsV0FoLUc4YnprZw?oc=5",
-      "source": "Todayville",
-      "published": "2026-10-17",
-      "found": "2026-10-29",
-      "via": "News: South Asian cultural event sponsorship Canada"
-    },
-    {
-      "title": "Brampton Punjabi Live Music Scene: A Vibrant 19-Year Circuit - NRI Affairs",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfQmtXZm53T0Z1Unp1bHJzcEU1MVNEMVU5NjRMcUxHWlVXbnpITW04YkhPajh0RHpSaVJJSHJzc1RINDVKbG5pMGxFT0xvdng3ZmR6VWVGaGlZTGlJMllBdTVNWDdLTDB5dDFXa0F3?oc=5",
-      "source": "NRI Affairs",
-      "published": "2026-09-30",
-      "found": "2026-10-29",
-      "via": "News: South Asian cultural event sponsorship Canada"
-    },
-    {
-      "title": "Statement by Minister Quinn on Pausing OSAP Payments to Private Postsecondary Institutions and Restoring Integrity to the OSAP System - ontario.ca",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMGg3SEFkX1RNbjYtek1qN1Y0OXBMY2U1eVRKV2Rmb3NBcllObWR6UzFrMUE5SzNOa2NndGxoM1c3bUtfWC1hUjVabXVqNmsxYnlOdUphT0F5OHRNUEpaMFNHSDFSR29DaUFkbUJfZG96VlBBZFpqc21yNm4xMjBXdC01ZWM0UTJVbE53OU83dlZDdmRzbkJhajVrdmc0cWZKNnk3NThzaW9MTHZlaUxqcjRraVlXUU5xMzBpUkZRY3FvYXZJV21zaGhrbTBQX0NabnI2ZnZPOUtkay1ZRV9GN0FyUXZkYlhFeXBZMjNOTjI4aTlOR3k1TEFPcWRvaGZpRzM1LU5DSmRuUQ?oc=5",
-      "source": "ontario.ca",
-      "published": "2026-10-06",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "Ontario Career Colleges Association Urges OSAP Payments for Students - Barrie 360",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Pc0piQTl5UW9JeEF6SjZtUHc5bmc4djZwR3BLN2pSOGlQcndZTkRNVlhsRFVSX1pvblIzMnJBQVRTTTdUUjVzckcxYjFoMkV4SFBOS3ZwVkxibnZwWXFSWmFHRzkzTy1IMUZPTHlkLURxQmZ2dkFnTQ?oc=5",
-      "source": "Barrie 360",
-      "published": "2026-10-07",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "U of G’s First Black Graduation Ceremony Makes History - U of G News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR05HNGh2S3psVDNWa0ZudEZMTnFCMXF0TzQ2RXFxQnRXcnFoM1Q5WHNybE1RcW90NDJSZXczOXNnTF8tVGQ2NXpsWlpMZUVoMGswWHRwbFh0ZlpxTGNXWWJTNmJoVXB2YmJ4T1J6Z0kyQUJCazdsd0ZtdUdhc1VyLXN3d1lRMXR1aG44RFgyVms?oc=5",
-      "source": "U of G News",
-      "published": "2026-10-06",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "Ontario refers OSAP concerns at private career colleges to provincial police - CBC",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlVCVDBmNWVlMzZIY3NKa3VfcE8yX1k1eERLSzhNVmpUTE1qMHI0RlBkWHRhR1J5alhnRldvTzh6QnpSWHpKOE8xZGxrdmU5blFwRktVd3hhWjVRLUo2dzhCVHc0YWl5MmVVWFM0OTVJSTYxTXJ3YkQ4aHlaNS1scFZubkZfRDV6TTJvWjF4QmZWTVpJTGRMY2psSHh5MFZmci0tejdsTWg0Zm9JT0VaTzl2cnpET3pkVU44?oc=5",
-      "source": "CBC",
-      "published": "2026-10-06",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "Ontario - Ontario Funding More Than 5,200 More Seats at York University to Prepare Students for In-Demand Careers - Education News Canada",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPRGVMTk1vVlV4eTE5RV84LW9vaEJlMUx1Mm1VSzFUQy1DWVFmbWMtNlhldDJZbGNTajFDSFBnZUF0UXRlZGd5NnZxSUJZMDBPU0htWWNhLTdGYlFIUlRQM1dhS0xGdk1leldPQXhESmRPcldvdkYyZElGZTRVaVhaRjFMTHA5OXduZklUN0tQbzE4QjZwbDI3SHd1ZGJtaWNmMkVCSEFEb3FDeG1IMU9tRk5fX3FCWjZNbkc0VE1YQnZnWTlHZExwOGU2bnlTczVPSDBrQWhtOWNBcnptNjRaN3l1UVhQN0RqQUJ6c1ZEeGJESmZYZ3Y3NlBwal9fdFBydkNtSERMSmFTNTNfRTJDTVUzbw?oc=5",
-      "source": "Education News Canada",
-      "published": "2026-10-01",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "Ontario pauses some skills training funding for unemployed people: career colleges - CityNews Toronto",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQblRIanVEc2x2TVZudmhwbF9TNVVQS3l6N01FLXpad0VJZkdjdkVVcmJHUWFrUXJiNVJqYzNvTGcwMTU0bHZweTFQZEVWcW16NnlBaWlDaVlnMGZ0Y2ZVb1BJeV9GQXg5SVcyLW9EUlhGbkNwSUk1MEl4SkZxN0Rua2ZYU2lQNl9zWEVITUwwUQ?oc=5",
-      "source": "CityNews Toronto",
-      "published": "2026-10-28",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "Ontario universities, colleges must enforce anti-hate policies or face defunding, says province - The Canadian Jewish News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUd4Tk11NnJDU2VfaTAtMUJQMlplbkJCYXRtR2syX3Z2cHB2UDJGeFo1RGpWb3hIYUloQWdjV0tTdzgtTzRQUlUzbXdZRkFEZXVEcTlpT3FJbHRMVVpmSzB5MW1pR0ttYlA1cUIycHNJYmo1ejNPRDNnN2hUMTQtLS00UkxvdW92SHRnZm5JX0t0al8tMndjWkMtVU5tNXYyWGQyamFBOWxCT29heUd5THVmZm00ejNT?oc=5",
-      "source": "The Canadian Jewish News",
-      "published": "2026-10-11",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "TMSU puts weight behind OSAP walkout - The Eyeopener",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iWFRYdExSeFNFQ0wzSVF0VnhQVXh6cm8wVExudDVQZDc5T2hSNUJyZk95ZDJVQjhEcW51UFJhMUlFNU1Fd3BPNk1NT2I2akRKWFUzdWhRbGZILVR3c1dYbDFRMTlZeEpTZjB6UFFvXzB0VzBMem8xVV9R?oc=5",
-      "source": "The Eyeopener",
-      "published": "2026-10-20",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "‘It’s a mess’: Northern Ont. career college students anxious and stressed following OSAP freeze - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYThiTDh2ZktBenF6cmcwQ0k4VXl6QUlhSndXSEdSa0hxZ2lmRlpZWmVCYTEtdUhFWlJnd3F2c3lTaXFyLXkwOTJlTWlndlJLSDFCb3o4Rmt2MmtmS3p2RzFBUlB5MHNvOGMwMVNBdWNweHF5cHpFT1RRbmlWcXJLMHFsbHhva2ozQXh6YWhoeGcyR1FCQVhvSkFwajEwalJLRUpCMjBVY2lHZkpWVkxTeklQc3lmNzZjM3A5dmROSzc3ZnFRMTg3ZnlqLUxIUnNuMWlsbEt3?oc=5",
-      "source": "CTV News",
-      "published": "2026-10-07",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "Provincial funding aims to increase access to student mental health care at Brock University - Niagara-on-the-Lake Local",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWDNtbFNScHh0Qm15WVlwdEVNRjBZNjJOei1vaE02czVicExkc18zU202UnVnVHBsYzBsMDNJTmJ5WWhnTm1SMzN2V2ZPYUxSb3Vxc1k4S1NkYWhXOHFuWjZLb3ViVTNKZ1hLTzhNZUdkNFFPRk5qTm43WUc5RkR3Wl93SFdCdW92ZTE4dFRUSzNwLUQ0T3c5Y2pudWhNODFValR2bTVxbDhaOHRwZzNYWWxsNDVnQ2RXZl9OSXNYUURoblJzeUNRV0VLWTBaQVh0VlM1TQ?oc=5",
-      "source": "Niagara-on-the-Lake Local",
-      "published": "2026-10-09",
-      "found": "2026-10-29",
-      "via": "News: student club grant Ontario university"
-    },
-    {
-      "title": "Dr. Andrew Grant wins Dean's Award for Excellence in Graduate Mentorship - Queen's University",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFNpZ1Q0TWQwbVVWWG10N19DdFYzWFlpbFBMakQ1QW1mdTZSdHItT2pMX3U1ZUl4TkpoQ1hrXzRYUzA4ZW1hcmh4MFVJb2VycnBRaW40Q2RaX2NMM0h2VmRyMGF6TlV2My1FSTF4aDVIX1ZhYTZacmloVEpzVGFQck53dnVXTHE1SWx5ZQ?oc=5",
-      "source": "Queen's University",
-      "published": "2026-10-07",
-      "found": "2026-10-29",
       "via": "News: student club grant Ontario university"
     }
   ]
